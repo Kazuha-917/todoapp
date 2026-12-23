@@ -965,5 +965,20 @@
     "credit": "Photo: Philippe48 — Wikimedia Commons, CC BY-SA 4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Bourj_Hammoud_Multilinguisme.jpg",
     "note": "Paper for-sale notice in a shop window, Bourj Hammoud: برسم البيع / A VENDRE / ԾԱԽՈՒ Է. Photo cropped to the notice (shop lettering above removed). Multi-licensed on Commons; CC BY-SA 4.0 chosen."
+  },
+  {
+    "no": "067",
+    "date": "2026-12-24",
+    "country": "USA (Oklahoma, Cherokee Nation)",
+    "country_ja": "アメリカ(オクラホマ・チェロキー)",
+    "headline": "雑貨店",
+    "headline_en": "Store",
+    "languages": [
+      "Cherokee",
+      "English"
+    ],
+    "credit": "Photo: Wolfgang Sauber — Wikimedia Commons, CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Adams_Corner_-_General_Store_1.jpg",
+    "note": "General store board at Adams Corner village, Cherokee Heritage Center, Tahlequah: ᎠᏓᎾᎤ / STORE (Cherokee text matches the Commons page's transcription). Photo cropped to the board. Multi-licensed on Commons; CC BY-SA 3.0 chosen. First card published via the claude-artifacts tools (publish_files)."
   }
 ]
