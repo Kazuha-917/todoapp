@@ -980,5 +980,21 @@
     "credit": "Photo: Wolfgang Sauber — Wikimedia Commons, CC BY-SA 3.0",
     "source_page": "https://commons.wikimedia.org/wiki/File:Adams_Corner_-_General_Store_1.jpg",
     "note": "General store board at Adams Corner village, Cherokee Heritage Center, Tahlequah: ᎠᏓᎾᎤ / STORE (Cherokee text matches the Commons page's transcription). Photo cropped to the board. Multi-licensed on Commons; CC BY-SA 3.0 chosen. First card published via the claude-artifacts tools (publish_files)."
+  },
+  {
+    "no": "068",
+    "date": "2026-12-25",
+    "country": "Mexico (Veracruz)",
+    "country_ja": "メキシコ(ベラクルス)",
+    "headline": "女性",
+    "headline_en": "Women",
+    "languages": [
+      "Spanish",
+      "English",
+      "Totonac"
+    ],
+    "credit": "Photo: Ralf Peter Reimann — Wikimedia Commons, CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Laktsumajan_restroom.jpg",
+    "note": "Women's restroom sign at El Tajín archaeological site (sign headed TAJÍN): Mujeres / Women / Laktsumajan. Photo cropped to the sign."
   }
 ]
